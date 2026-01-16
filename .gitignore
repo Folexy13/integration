@@ -1,0 +1,10 @@
+/docs/guide.md
+/docs/sequenced.md
+node_modules/
+envoy/
+opa/
+prometheus/
+dist/
+grafana/
+*.log
+*.tmp
